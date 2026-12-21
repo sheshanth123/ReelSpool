@@ -5,7 +5,7 @@ Generic Python library and CLI to turn images, remote videos, and synthesized am
 ## Installation
 
 ```bash
-pip install -e ".[dev,ffmpeg]"
+uv sync --extra dev --extra ffmpeg
 ```
 
 ## Quick Start
