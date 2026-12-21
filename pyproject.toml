@@ -37,6 +37,11 @@ dev = ["pytest>=8.0", "build>=1.2"]
 [project.scripts]
 reelspool = "reelspool.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/sheshanth123/ReelSpool"
+Repository = "https://github.com/sheshanth123/ReelSpool"
+Issues = "https://github.com/sheshanth123/ReelSpool/issues"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/reelspool"]
 

@@ -10,9 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: astral-sh/setup-uv@v5
         with:
-          python-version: "3.12"
-      - run: pip install -e ".[dev]"
-      - run: pytest
-      - run: python -m build
+          enable-cache: true
+      - run: uv python install 3.12
+      - run: uv sync --extra dev --frozen
+      - run: uv run pytest
+      - run: uv build
