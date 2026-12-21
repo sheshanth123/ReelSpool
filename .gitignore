@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# Generated media
+*.mp4
+*.wav
+*.mp3
+*.mov
+
+# Tooling / OS
+.pytest_cache/
+.vscode/
+.DS_Store
+Thumbs.db
