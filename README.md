@@ -2,12 +2,6 @@
 
 Generic Python library and CLI to turn images, remote videos, and synthesized ambient audio into social-ready MP4 reels (YouTube, Instagram, Facebook, and more).
 
-## Features
-
-- **Slideshow builder (`reelspool slideshow`)** — Fetch images (e.g., from NASA's public Image Library API) and render H.264 MP4s with Ken Burns zoom, crossfades, captions, and optional audio.
-- **Video downloader & muxer (`reelspool download` / `reelspool mux`)** — Download a remote video or combine local video + audio files with `ffmpeg`.
-- **Ambient audio synthesizer (`reelspool audio`)** — Generate stereo ambient WAV tracks purely in Python (`numpy` + `wave`) with mood presets (`space`, `calm`, `deep`).
-
 ## Installation
 
 ```bash

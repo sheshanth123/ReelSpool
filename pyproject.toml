@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "sheshmltv", email = "sheshanth@techvariable.com" },
+    { name = "Sheshanth" },
 ]
 keywords = ["video", "audio", "reels", "slideshow", "ffmpeg", "social-media"]
 classifiers = [
